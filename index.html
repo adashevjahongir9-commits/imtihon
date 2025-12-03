@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *,
+        html {
+            font-family: sans-serif;
+        }
+
+        body {
+            background-color: black;
+        }
+
+        .sahifa {
+            color: blue;
+            text-align: center;
+        }
+
+        .card {
+            background-color: rgb(21, 21, 21);
+            justify-self: center;
+            width: 800px;
+            color: white;
+            padding: 1px 10px;
+            border-radius: 7px;
+            margin: 40px 40px;
+        }
+
+        h1 {
+            font-size: 20px;
+        }
+
+        .card:hover {
+            box-shadow: 1px 1px 6px blue;
+            transition: 1s;
+            translate: 3px;
+        }
+
+        .game {
+            color: white;
+            font-family: sans-serif;
+            background-color: black;
+            height: 29px;
+            padding: 8px;
+            border-radius: 6px;
+
+        }
+
+        .game:hover {
+            transition: 1s;
+            transform: scale(1);
+            translate: 10px;
+            box-shadow: 1px 1px 3px white;
+            border-left: 4px solid blue;
+        }
+
+        #qosh {
+            background-color: blue;
+            padding: 17px 17px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        #ayir {
+            background-color: blueviolet;
+            padding: 17px 17px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        #kopaytir {
+            background-color: orange;
+            padding: 17px 17px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        #bol {
+            background-color: red;
+            padding: 17px 17px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .dev {
+            justify-self: center;
+            display: flex;
+            gap: 30px;
+        }
+
+        #salom {
+            background-color: blue;
+            padding: 17px 17px;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            box-shadow: 1px 1px 3px blue;
+        }
+
+        #rang {
+            background-color: blueviolet;
+            padding: 17px 17px;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            box-shadow: 1px 1px 3px blueviolet;
+        }
+
+        #is {
+            background-color: orange;
+            padding: 17px 17px;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            box-shadow: 1px 1px 3px orange;
+        }
+
+        .div {
+            display: flex;
+            margin-left: 150px;
+            padding: 50px;
+            gap: 20px;
+        }
+
+        #input {
+            background-color: black;
+            width: 350px;
+            height: 40px;
+            border-radius: 5px;
+        }
+
+        #inp {
+            background-color: black;
+            width: 350px;
+            height: 40px;
+            border-radius: 5px;
+        }
+
+        .deev {
+            padding-bottom: 30px;
+            justify-self: center;
+            margin-top: 10px;
+        }
+
+        #text {
+            background-color: black;
+            width: 350px;
+            height: 37px;
+            border-radius: 5px;
+        }
+
+        #btn {
+            padding: 10px 20px;
+        }
+
+        .hover {
+            height: 2px;
+            background-color: blue;
+        }
+
+        #buton {
+            padding: 10px 20px;
+            margin-left: 532px;
+            margin-top: 20px;
+        }
+
+        .class {
+            justify-self: center;
+        }
+
+        body.dark {
+            background-color: rgb(52, 49, 49);
+        }
+    </style>
+</head>
+
+<body>
+    <h2 class="sahifa">Mening Shaxsiy Sahifam</h2>
+    <section class="card">
+        <h1>Men haqimda</h1>
+        <div class="hover"></div>
+        <h1 id="ism">Ismim: Ali</h1>
+        <h1>Yoshim: 12</h1>
+        <h1>Sevimli rangim: Ko'k</h1>
+    </section>
+
+    <section class="card">
+        <h1>Sevimli o'yinlarim</h1>
+        <div class="hover"></div>
+        <h1 class="game">Futbol</h1>
+        <h1 class="game">Shaxmat</h1>
+        <h1 class="game">Vidio o'yinlar</h1>
+    </section>
+
+    <section class="card">
+        <div class="div">
+            <button onclick="salom()" id="salom">Salom berish</button>
+            <button onclick="orqafon()" id="rang">Rang o'zgartirish</button>
+            <button onclick="ism()" id="is">Ism o'zgartirish</button>
+        </div>
+    </section>
+
+    <section class="card">
+        <h1>Matematik kalkulyator</h1>
+        <div class="hover"></div>
+        <div class="deev">
+            <input type="number" id="input" placeholder="Birinchi raqam">
+            <input type="number" id="inp" placeholder="Ikkinchi raqam">
+        </div>
+
+        <div class="dev">
+            <button id="qosh">➕</button>
+            <button id="ayir">➖</button>
+            <button id="kopaytir">✖️</button>
+            <button id="bol">➗</button>
+        </div>
+        <p id="javob"></p>
+    </section>
+
+    <section class="card">
+        <h1>Vazifalar ro'yxati</h1>
+        <div></div>
+        <div class="class">
+            <input type="text" id="text" placeholder="Yangi vazifa kiriting...">
+            <button id="btn">Qo'shish</button>
+        </div>
+        <button id="buton">Tozalash</button>
+    </section>
+
+    <script>
+        function salom() {
+            alert('Assalomu aleykum');
+        }
+
+        function orqafon() {
+            document.body.classList.toggle('dark')
+        }
+
+        function ism() {
+            let ism = prompt('Ismingizni kiriting');
+        }   
+
+
+    </script>
+</body>
+
+</html>
